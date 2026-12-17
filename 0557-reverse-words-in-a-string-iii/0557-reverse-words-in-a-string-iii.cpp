@@ -17,15 +17,15 @@ public:
             }
         }
 
-        if (space == 0) {
-            i = 0;
-            int k = s.size() - 1;
-            while (i < k) {
-                swap(s[i], s[k]);
-                i++;
-                k--;
-            }
-        }
+        // if (space == 0) {
+        //     i = 0;
+        //     int k = s.size() - 1;
+        //     while (i < k) {
+        //         swap(s[i], s[k]);
+        //         i++;
+        //         k--;
+        //     }
+        // }
         return s;
     }
 };
