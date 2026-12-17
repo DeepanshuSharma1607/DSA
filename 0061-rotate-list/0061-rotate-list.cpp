@@ -10,29 +10,22 @@
  */
 class Solution {
 public:
+    ListNode* reverse(ListNode* head){
+        ListNode* prev = nullptr;
+        ListNode* curr = head;
+        while(curr){
+            ListNode* nextNode = curr->next;
+            curr->next=prev;
+            prev=curr;
+            curr=nextNode;
+        }
+        return prev;
+    }
     ListNode* rotateRight(ListNode* head, int k) {
-        if(head==NULL ||k==0){
-            return head;
-        }
-        ListNode* tail=head;
-        ListNode* temp=head;
-        int len=1;
-        while(tail->next!=NULL){
-            tail=tail->next;
-            len++;
-        }
-        if(k%len==0) return head;
-        k=k%len;
-        tail->next=head;
-        int t=1;
-        while(temp!=NULL){
-            if(t==len-k){
-                head=temp->next;
-                temp->next=NULL;
-                return head;
-            }
-            temp=temp->next;
-            t++;
+        if(!head || !head->next) return head;
+        while(k--){
+            head=reverse(head);
+            head->next=reverse(head->next);
         }
         return head;
     }
