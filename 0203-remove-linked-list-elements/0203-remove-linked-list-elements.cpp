@@ -11,22 +11,17 @@
 class Solution {
 public:
     ListNode* removeElements(ListNode* head, int val) {
-        vector<ListNode*>st;
-        ListNode* temp = head;
-        while(temp){
-            if(temp->val!=val) st.push_back(temp);
-            temp=temp->next;
+       ListNode* dummy = new ListNode(0);
+       dummy->next=head;
+       ListNode* curr=dummy;
+       while(curr->next){
+        if(curr->next->val==val){
+            curr->next=curr->next->next;
         }
-        if(st.empty()) return nullptr;
-        head=st[0];
-        temp=head;
-        int i=1;
-        while(i<st.size()){
-            temp->next=st[i];
-            i++;
-            temp=temp->next;
+        else{
+            curr=curr->next;
         }
-        temp->next=nullptr;
-        return head;
+       }
+       return dummy->next;
     }
 };
