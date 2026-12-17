@@ -272,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/DeepanshuSharma1607/DSA/tree/master/0020-valid-parentheses) |
+| [0155-min-stack](https://github.com/DeepanshuSharma1607/DSA/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/DeepanshuSharma1607/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/DeepanshuSharma1607/DSA/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/DeepanshuSharma1607/DSA/tree/master/0496-next-greater-element-i) |
@@ -287,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/DeepanshuSharma1607/DSA/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/DeepanshuSharma1607/DSA/tree/master/0232-implement-queue-using-stacks) |
 ## Monotonic Stack
 |  |
