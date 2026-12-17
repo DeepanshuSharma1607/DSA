@@ -23,13 +23,14 @@ public:
             temp = temp->next;
         }
         k %= len;
+        if(k==0) return head;
         int i = len - k-1;
         temp = head;
-        last->next=head;
         while (i--) {
             temp = temp->next;
         }
         ListNode* newHead = temp->next;
+        last->next=head;
         temp->next = nullptr;
         return newHead;
     }
