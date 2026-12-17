@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/DeepanshuSharma1607/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0605-can-place-flowers](https://github.com/DeepanshuSharma1607/DSA/tree/master/0605-can-place-flowers) |
 | [0724-find-pivot-index](https://github.com/DeepanshuSharma1607/DSA/tree/master/0724-find-pivot-index) |
+| [0735-asteroid-collision](https://github.com/DeepanshuSharma1607/DSA/tree/master/0735-asteroid-collision) |
 | [0766-toeplitz-matrix](https://github.com/DeepanshuSharma1607/DSA/tree/master/0766-toeplitz-matrix) |
 | [0832-flipping-an-image](https://github.com/DeepanshuSharma1607/DSA/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/DeepanshuSharma1607/DSA/tree/master/0867-transpose-matrix) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/DeepanshuSharma1607/DSA/tree/master/0735-asteroid-collision) |
 | [0832-flipping-an-image](https://github.com/DeepanshuSharma1607/DSA/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/DeepanshuSharma1607/DSA/tree/master/0867-transpose-matrix) |
 ## Bit Manipulation
@@ -276,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/DeepanshuSharma1607/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/DeepanshuSharma1607/DSA/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/DeepanshuSharma1607/DSA/tree/master/0496-next-greater-element-i) |
+| [0735-asteroid-collision](https://github.com/DeepanshuSharma1607/DSA/tree/master/0735-asteroid-collision) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/DeepanshuSharma1607/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Recursion
 |  |
